@@ -26519,6 +26519,15 @@
 				"$gamePlayer._x=evt._x; $gamePlayer._y=evt._y; $gamePlayer._realX=evt._realX; $gamePlayer._realY=evt._realY;"
 			]},
 			{"code":655,"indent":1,"parameters":[
+				"$gamePlayer.followers().forEach(chr=>{"
+			]},
+			{"code":655,"indent":1,"parameters":[
+				" chr._x=evt._realX; chr._y=evt._realY; chr._realX=evt._realX; chr._realY=evt._realY;"
+			]},
+			{"code":655,"indent":1,"parameters":[
+				"})"
+			]},
+			{"code":655,"indent":1,"parameters":[
 				"} }"
 			]},
 			{"code":355,"indent":1,"parameters":[
