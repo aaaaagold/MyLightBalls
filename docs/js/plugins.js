@@ -113,6 +113,8 @@ var $plugins =
 {"name":"agold404_Trait_duplicatedStates","status":true,"description":"specifying a state can be stacked multiple times","parameters":{"GlobalChanges":"\"0\"\r"}},
 {"name":"agold404_Trait_levelUpEval","status":true,"description":"make number of save files be infinity","parameters":{"GlobalEvalBefore":"\"\"","GlobalEvalAfter":"\"\""}},
 {"name":"agold404_Trait_onBattleStartEval","status":true,"description":"eval codes onBattleStart, set on traits","parameters":{}},
+{"name":"agold404_Trait_onExecuteDamageGaveEval","status":true,"description":"eval codes on giving damage in `onExecuteDamage`","parameters":{}},
+{"name":"agold404_Trait_onExecuteDamageGotEval","status":true,"description":"eval codes on getting executeDamage in `onExecuteDamage`","parameters":{}},
 {"name":"agold404_Trait_statesStackTimes","status":true,"description":"specifying a state can be stacked multiple times","parameters":{"GlobalChanges":"\"0\"\r"}},
 {"name":"agold404_TroopEval","status":true,"description":"run an event page of a troop BEFORE entering battle scene","parameters":{}},
 {"name":"agold404_Ui_missions","status":true,"description":"UI for missions","parameters":{}},
